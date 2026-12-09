@@ -103,8 +103,7 @@ class MainActivity : Activity() {
         content.addView(sectionTitle("REWARDS").withTop(24))
         val rewards = card()
         rewards.addView(text("Your GH points", 13f, muted, false))
-        pointsText = text("$points points", 25f, white, true).withTop(4) as TextView
-        pointsText.text = "$" + points + " points"
+        pointsText = text(points.toString() + " points", 25f, white, true).withTop(4) as TextView
         rewards.addView(pointsText)
         rewards.addView(text("Complete a demo quest to earn local prototype points.", 12f, muted, false).withTop(4))
         questButton = button(if (questClaimed) "Quest completed" else "Claim daily demo reward · +25 points") {
@@ -115,7 +114,7 @@ class MainActivity : Activity() {
                     .putInt("points", points)
                     .putBoolean("quest_claimed", true)
                     .apply()
-                pointsText.text = "$" + points + " points"
+                pointsText.text = points.toString() + " points"
                 questButton.text = "Quest completed"
                 questButton.isEnabled = false
                 questButton.alpha = 0.65f
