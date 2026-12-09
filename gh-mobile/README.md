@@ -25,3 +25,5 @@ Builds are produced by the GH Mobile GitHub Actions workflow on this branch.
 SDK package configuration updated for CI.
 
 CI uses the runner-provided Android SDK tools.
+
+Build uses Java 17 targets for both Kotlin and Java.
