@@ -23,3 +23,5 @@ APK output: `app/build/outputs/apk/debug/app-debug.apk`
 Builds are produced by the GH Mobile GitHub Actions workflow on this branch.
 
 SDK package configuration updated for CI.
+
+CI uses the runner-provided Android SDK tools.
